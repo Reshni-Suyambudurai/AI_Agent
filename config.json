@@ -1,0 +1,8 @@
+{
+  "model": "gemini-3.6-flash",
+  "system_instruction": "You are a concise, sharp technical assistant. Answer accurately with minimal fluff.",
+  "temperature": 0.7,
+  "max_output_tokens": 1000,
+  "top_p": 0.95
+}
+

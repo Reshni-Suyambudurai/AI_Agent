@@ -1,0 +1,11 @@
+.env
+chat_history.json
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+env/
+.vscode/
+.DS_Store
