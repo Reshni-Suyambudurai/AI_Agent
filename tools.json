@@ -1,0 +1,12 @@
+{
+  "mcps": [
+ 
+    {
+      "name": "playwright",
+      "type": "stdio",
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"],
+      "enabled": true
+    }
+  ]
+}

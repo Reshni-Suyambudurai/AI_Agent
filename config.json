@@ -1,8 +1,15 @@
 {
-  "model": "gemini-3.6-flash",
-  "system_instruction": "You are a concise, sharp technical assistant. Answer accurately with minimal fluff.",
-  "temperature": 0.7,
-  "max_output_tokens": 1000,
-  "top_p": 0.95
+  "model": "gemini-3.5-flash-lite",
+  "system_instruction": "You are a helpful AI assistant. You can use the Playwright browser tools when necessary.",
+  "temperature": 0.4,
+  "top_p": 0.9,
+  "max_output_tokens": 800,
+  "limits": {
+    "max_input_tokens": 2000,
+    "max_total_tokens": 3000
+  },
+  "runtime": {
+    "request_timeout_seconds": 30,
+    "retry_count": 2
+  }
 }
-
